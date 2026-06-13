@@ -1,0 +1,20 @@
+<!-- Shared navbar partial included by each page template -->
+<header>
+  <nav>
+    <!-- Main navigation list for site pages -->
+    <ul class="navbar">
+      <!-- Home page link; active class highlights the current page -->
+      <li>
+        <a href="/" class="<%= activePage === 'home' ? 'active' : '' %>">Home</a>
+      </li>
+      <!-- Our Services page link -->
+      <li>
+        <a href="/services" class="<%= activePage === 'services' ? 'active' : '' %>">Our Services</a>
+      </li>
+      <!-- Contact us page link -->
+      <li>
+        <a href="/contact" class="<%= activePage === 'contact' ? 'active' : '' %>">Contact us</a>
+      </li>
+    </ul>
+  </nav>
+</header>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Defines character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Ensures responsiveness on all screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Dynamic title passed from Express (EJS template) -->
+    <title><%= title %></title>
+
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+
+  <body>
+    <!-- Header section with navigation menu -->
+    <header>
+      <nav>
+        <!-- Navigation links -->
+        <ul class="navbar">
+          <!-- Home page link -->
+          <li><a href="/">Home</a></li>
+
+          <!-- Services page link -->
+          <li><a href="/services">Our Services</a></li>
+
+          <!-- Contact page link -->
+          <li><a href="/contact">Contact us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main content section -->
+    <main>
+      <!-- Card container for closed message -->
+      <div class="card">
+        <!-- Page heading -->
+        <h1>We're Closed</h1>
+
+        <!-- Dynamic message passed from backend -->
+        <p><%= message %></p>
+
+        <!-- Information about working hours -->
+        <p>
+          Please come back during our working hours:
+          Monday through Friday, 9:00 to 17:00.
+        </p>
+      </div>
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+      Express Checkpoint App
+    </footer>
+  </body>
+</html>

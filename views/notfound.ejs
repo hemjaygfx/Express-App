@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Defines character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Makes the page responsive on all screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Dynamic page title passed from Express (EJS template) -->
+    <title><%= title %></title>
+
+    <!-- External stylesheet for styling the page -->
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+
+  <body>
+    <!-- Header section containing navigation bar -->
+    <header>
+      <nav>
+        <!-- Navigation links list -->
+        <ul class="navbar">
+          <!-- Link to Home page -->
+          <li><a href="/">Home</a></li>
+
+          <!-- Link to Services page -->
+          <li><a href="/services">Our Services</a></li>
+
+          <!-- Link to Contact page -->
+          <li><a href="/contact">Contact us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main content area -->
+    <main>
+      <!-- Card container for 404 message -->
+      <div class="card">
+        <!-- Error title -->
+        <h1>Page Not Found</h1>
+
+        <!-- Displays the invalid path dynamically -->
+        <p>
+          The page <strong><%= path %></strong> does not exist.
+        </p>
+
+        <!-- Guidance message for user navigation -->
+        <p>
+          Use the navigation above to return to a valid page.
+        </p>
+      </div>
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+      Express Checkpoint App
+    </footer>
+  </body>
+</html>
